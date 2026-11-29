@@ -1,0 +1,11 @@
+# KiCad local files and backups
+*.kicad_prl
+*-backups/
+~*.lck
+*.kicad_*.lck
+# Local build outputs
+build/
+.pio/
+# OS metadata
+.DS_Store
+Thumbs.db
