@@ -1,0 +1,23 @@
+Item,Designator,Qty,Value,Package,Note
+1,R1,1,1M,1005 (0402),
+2,R2 R3,2,5k1,1005 (0402),
+3,R4,1,10k,1005 (0402),
+4,R5,1,4k7,1005 (0402),
+5,R6,1,100k,1005 (0402),
+6,R7 R8 R9 R10 R11 R12 R13,7,330R,1005 (0402),
+7,C1,1,4n7 1kV,1206,
+8,C2,1,4u7,0603 (1608),
+9,C3 C4,2,100n,1005 (0402),
+10,D1,1,PRTR5V0U2X,SOT-143,
+11,D2,1,B5819WS,SOD-323,substitute of the Rev.A7 part (stock / lead time)
+12,DL1,1,GREEN,1005 (0402),PWR green
+13,DL2,1,BLUE,1005 (0402),MON blue
+14,DL3,1,ORANGE,1005 (0402),PROG orange
+15,DL4,1,RED,1005 (0402),HEAD red (blinks without a head)
+16,F1,1,PTC 500mA,1206,
+17,U1,1,CH552G,SOP-16 (150 mil),
+18,J1,1,USB4085-GF-A,"USB Type-C receptacle, through hole","mounted from the BACK (body on the back side), soldered on the top"
+19,P1 P2 P3 P4 P5,5,pogo pin,"DIP pogo pin, tail 0.6-0.9 (hole 1.0, land 1.9)","on the BACK (pedestal side), soldered on the top; low-cost DIP pogo pin (flange 2.0, barrel 1.5, tail 0.6-0.9), height chosen with the pedestal; soldered through the pedestal guide"
+20,J2,0,DNP,"1x7 2.54 mm, through hole","DNP - user fits a straight or right-angle 1x7 header (e.g. Akizuki PH-1X__RG(2)). pin 1 GND (square), 2 UPDI, 3 RXout, 4 TXin, 5 +5V_HDR, 6 +5V_HDR, 7 +5V; short pin on 6-7 = 5V EN"
+21,BT1,0,DNP,"1x2 1.27 mm, through hole","DNP - not fitted (BOOT, 1.27 mm: short the two holes at plug-in to recover the ROM bootloader)"
+,"H1-H4 (M2 NPTH dia 2.1, corners) are not parts",,,,

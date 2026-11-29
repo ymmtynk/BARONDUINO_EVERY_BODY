@@ -1,0 +1,13 @@
+M48
+; non-plated holes: 4 x M2 clearance dia 2.10 (board corners, pedestal fixing)
+FMAT,2
+METRIC,TZ
+T1C2.100
+%
+T1
+X2.500Y2.500
+X28.500Y2.500
+X2.500Y25.500
+X28.500Y25.500
+T0
+M30

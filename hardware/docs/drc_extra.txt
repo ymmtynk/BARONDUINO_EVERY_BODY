@@ -1,0 +1,77 @@
+BARONDUINO EVERY/BODY BARONDUINO_EVERY_BODY_RevA4  Rev.A4  - Gerber read-back check
+
+[OK] copper: DRC (clearance 0.200, nets, pour, widths, vias)
+      min copper clearance found: 0.1500 mm ('USB_DP', 'USB_DM', 'F'); note: power net GND has a 0.3000 mm track [4.75, 11.025]; note: power net GND has a 0.3000 mm track [4.75, 16.975]; note: power net GND has a 0.3000 mm track [6.3475, 10.7775]
+[OK] copper: track angles (45 deg only, no 90 deg bends)
+      all segments on 0/45/90 directions, all bends 45 deg
+[OK] paste: 66 openings all inside front SMD pads
+      ok
+[OK] paste: every front SMD pad has paste (66 pads)
+      ok
+[OK] mask F: all 100 pads covered
+      ok
+[OK] mask F: 96 openings, none without a pad
+      ok
+[OK] mask B: all 34 pads covered
+      ok
+[OK] mask B: 38 openings, none without a pad
+      ok (LED windows excluded: 4)
+[OK] silk F: not on lands or plated holes (tented vias may be covered)
+      px on mask 0, on holes 0; closest silk to a mask opening 0.110 mm
+[OK] silk B: not on lands or plated holes (tented vias may be covered)
+      px on mask 0, on holes 0; closest silk to a mask opening 0.140 mm; LED names in the LED windows (intended): 1.94 mm2
+[OK] drill: 52 holes, copper on both sides around every hole
+      ok
+[OK] drill: 0 castellations centred on the outline
+      []
+
+copper report (design-rule check):
+  min copper clearance found: 0.1500 mm ('USB_DP', 'USB_DM', 'F')
+  note: power net GND has a 0.3000 mm track [4.75, 11.025]
+  note: power net GND has a 0.3000 mm track [4.75, 16.975]
+  note: power net GND has a 0.3000 mm track [6.3475, 10.7775]
+  note: power net GND has a 0.3000 mm track [6.3475, 17.2225]
+  note: power net GND has a 0.3000 mm track [4.4, 11.025]
+  note: power net GND has a 0.3000 mm track [4.4, 16.975]
+  note: power net GND has a 0.2500 mm track [4.12, 5.2]
+  note: power net GND has a 0.2500 mm track [6.05, 7.2]
+  note: power net GND has a 0.2500 mm track [8.2, 12.9]
+  note: power net GND has a 0.2500 mm track [9.6, 17.2]
+  note: power net GND has a 0.2500 mm track [9.6, 10.61]
+  note: power net GND has a 0.2500 mm track [8.58, 9.4]
+  note: power net GND has a 0.2500 mm track [8.58, 8.8]
+  note: power net GND has a 0.2500 mm track [11.5, 22.45]
+  note: power net +5V has a 0.2500 mm track [14.6, 20.8]
+  note: power net +5V has a 0.2500 mm track [12.4, 10.825]
+  note: power net +5V has a 0.2500 mm track [12.4, 10.825]
+  note: power net GND has a 0.2500 mm track [12.4, 12.095]
+  note: power net GND has a 0.2500 mm track [5.49, 0.9]
+  note: power net GND has a 0.2500 mm track [7.99, 0.9]
+  note: power net GND has a 0.2500 mm track [10.69, 0.9]
+  note: power net GND has a 0.2500 mm track [13.19, 0.9]
+  note: power net GND has a 0.2500 mm track [22.89, 11.14]
+  note: power net GND has a 0.3000 mm track [19.9282, 13.3282]
+  note: power net GND has a 0.3000 mm track [19.9282, 14.6718]
+  note: power net GND has a 0.3000 mm track [21.2718, 13.3282]
+  note: power net GND has a 0.3000 mm track [21.2718, 14.6718]
+  note: power net GND has a 0.3000 mm track [28.199, 5.779]
+  note: power net GND has a 0.3000 mm track [28.199, 6.981]
+  note: power net GND has a 0.3000 mm track [29.401, 5.779]
+  note: power net GND has a 0.3000 mm track [29.401, 6.981]
+  note: power net GND has a 0.3000 mm track [7.25, 0.55]
+  note: power net GND has a 0.3000 mm track [9.85, 0.55]
+  note: power net GND has a 0.3000 mm track [12.45, 0.55]
+  nets fully connected: False
+  bottom pour pieces: 1
+  vias: 18
+  parallel runs (overlap >= 0.8 mm), edge-to-edge gap:
+    0.2500 mm (9.8 mil)  +5V / LED_MON  layer F  overlap 6.77 mm
+    0.2750 mm (10.8 mil)  VBUS / N7  layer F  overlap 2.24 mm
+    0.2803 mm (11.0 mil)  RX_OUT / TX_IN  layer F  overlap 6.31 mm
+  violations: 1
+  note: net N9 in 4 pieces = the 4 J1 shell legs, joined by the one-piece connector shell (intended)
+
+RESULT: ALL CHECKS OK
+
+---- extra checks ----
+extra checks: 0 violations
