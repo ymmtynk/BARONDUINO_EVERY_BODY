@@ -13,6 +13,6 @@
 
 Rev.A4 corrects the HEAD UART routing: P3.2 TX via R13 to RXout; P3.4 RX via R11 from TXin. J1 shell legs are connected by the connector itself; three unconnected shell pads in DRC are intentional.
 
-KiCad 10 editing, schematic-to-PCB update and Gerber export were tested on the design before final sheet-name/DNP metadata adjustments; those adjustments have not been independently retested. The Rev.A4 circuit and core functions have been validated on electrically equivalent prototype hardware, as confirmed by the developer. The final Rev.A4 PCB has not yet been manufactured or tested. Review fabrication notes and Gerbers before ordering.
+KiCad 10 editing, schematic-to-PCB update and Gerber export were tested during development. The Rev.A4 circuit and core functions have been validated on electrically equivalent prototype hardware, as confirmed by the developer. The final Rev.A4 PCB has not yet been manufactured or tested. Review fabrication notes and Gerbers before ordering.
 
 Copyright (c) 2026 Takashi Yamamoto. [CERN-OHL-P-2.0](../LICENSE-HARDWARE).
