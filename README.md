@@ -19,7 +19,7 @@ See the [BARONDUINO EVERY project](https://github.com/ymmtynk/BARONDUINO_EVERY) 
 
 ## Development status / 開発状況
 
-Rev.A4 editable hardware design and firmware Rev.5 are published. Prototype BODY with HEAD A8 and firmware Rev.4 were tested for Arduino IDE upload and automatic serial monitor recovery. Rev.5 changes comments only; executable source is unchanged. Rev.A4 hardware has not yet been manufactured or tested. Rev.A3 manufacturing files are not released.
+Rev.A4 editable hardware design and firmware Rev.5 are published. Prototype BODY with HEAD A8 and firmware Rev.4 were tested for Arduino IDE upload and automatic serial monitor recovery. Rev.5 changes comments only; executable source is unchanged. The Rev.A4 circuit and core functions have been validated on electrically equivalent prototype hardware, as confirmed by the developer. The final Rev.A4 PCB has not yet been manufactured or tested. Rev.A3 manufacturing files are not released.
 
 USB development VID/PID: 1209:C550 (shared ch55xduino PID). Dedicated PID not yet assigned.
 
