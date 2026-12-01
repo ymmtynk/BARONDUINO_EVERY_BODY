@@ -6,7 +6,11 @@ HEADの開発・書き込み・シリアル通信を担当するBODYの公式公
 
 See the [BARONDUINO EVERY project](https://github.com/ymmtynk/BARONDUINO_EVERY) for HEAD and Arduino board definitions.
 
-![BODY Rev.A4 top](hardware/images/BARONDUINO_EVERY_BODY_RevA4_top.png)
+| Top / 表面 | Bottom / 裏面 |
+| :---: | :---: |
+| <img src="hardware/images/BARONDUINO_EVERY_BODY_RevA4_top.png" alt="BODY Rev.A4 top" width="400"> | <img src="hardware/images/BARONDUINO_EVERY_BODY_RevA4_bottom.png" alt="BODY Rev.A4 bottom" width="400"> |
+
+Rev.A4 corrects the HEAD UART routing. The five pogo pins connect to the HEAD before embedding. J2 provides access to UPDI and UART for an embedded HEAD with accessible debug terminals. [Hardware details and design files](hardware/)
 
 ## Features / 機能
 
