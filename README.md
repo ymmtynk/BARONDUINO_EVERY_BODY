@@ -14,6 +14,8 @@ HEADとArduinoボード定義については[BARONDUINO Everyプロジェクト]
 
 Rev.A4ではHEADのUART配線を修正しています。埋め込み前は5本のポゴピンでHEADと接続し、埋め込み後はJ2からHEADのデバッグ端子を介してUPDIおよびUARTにアクセスできます。[ハードウェア仕様・設計データ](hardware/)
 
+HEADを埋め込み先から給電している場合、FW更新のみならGND・UPDIの2本で接続できます。シリアル通信も利用する場合はRX・TXを追加します。5V端子は接続不要です。
+
 ## Features / 機能
 
 - CH552GによるUSB CDCインターフェース
