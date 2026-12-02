@@ -12,7 +12,6 @@
 
 ![HEAD mounted](https://raw.githubusercontent.com/ymmtynk/BARONDUINO.uk/main/assets/product/body_ped_head_t_s.png)
 
-製造用基板図：[表面](images/BARONDUINO_EVERY_BODY_RevA4_top.png) / [裏面](images/BARONDUINO_EVERY_BODY_RevA4_bottom.png)
 
 Rev.A4 corrects the HEAD UART routing: P3.2 TX via R13 to RXout; P3.4 RX via R11 from TXin. J1 shell legs are connected by the connector itself; three unconnected shell pads in DRC are intentional.
 
