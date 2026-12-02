@@ -4,38 +4,38 @@
 
 HEADの開発・書き込み・シリアル通信を担当するBODYの公式公開リポジトリです。
 
-See the [BARONDUINO EVERY project](https://github.com/ymmtynk/BARONDUINO_EVERY) for HEAD and Arduino board definitions.
+HEADとArduinoボード定義については[BARONDUINO Everyプロジェクト](https://github.com/ymmtynk/BARONDUINO_EVERY)を、使用方法は[スタートアップガイド](https://baronduino.uk/every/start/)をご覧ください。
 
 <img src="https://raw.githubusercontent.com/ymmtynk/BARONDUINO.uk/main/assets/product/body_ped_t_s.png" alt="BODY assembled illustration" width="400">
 
 *実装イメージ / Assembled illustration*
 
-Rev.A4 corrects the HEAD UART routing. The five pogo pins connect to the HEAD before embedding. J2 provides access to UPDI and UART for an embedded HEAD with accessible debug terminals. [Hardware details and design files](hardware/)
+Rev.A4ではHEADのUART配線を修正しています。埋め込み前は5本のポゴピンでHEADと接続し、埋め込み後はJ2からHEADのデバッグ端子を介してUPDIおよびUARTにアクセスできます。[ハードウェア仕様・設計データ](hardware/)
 
 ## Features / 機能
 
-- CH552G USB CDC interface
+- CH552GによるUSB CDCインターフェース
 - SerialUPDI: 115200 bps, 8E2 (PROG LED)
-- Serial monitor: 8N1 (MON LED)
-- Automatic return to MON hardware mode after 1 s without host traffic
-- HEAD detection and status indication
-- 1200 bps touch triggers the BODY bootloader; do not use it for HEAD uploads.
+- シリアルモニター： 8N1 (MON LED)
+- ホストからの通信が約1秒途絶えるとMONハードウェアモードへ自動復帰
+- HEADの装着検出と状態表示
+- 1200 bpsでのポート操作はBODYのブートローダーを起動します。HEADへの書き込みには使用しないでください。
 
 ## Development status / 開発状況
 
-Rev.A4 editable hardware design and firmware Rev.5 are published. Prototype BODY with HEAD A8 and firmware Rev.4 were tested for Arduino IDE upload and automatic serial monitor recovery. Rev.5 changes comments only; executable source is unchanged. The Rev.A4 circuit and core functions have been validated on electrically equivalent prototype hardware, as confirmed by the developer. The final Rev.A4 PCB has not yet been manufactured or tested. Rev.A3 manufacturing files are not released.
+Rev.A4の編集可能なハードウェア設計データとファームウェアRev.5を公開しています。試作BODY、HEAD A8、ファームウェアRev.4の組み合わせで、Arduino IDEからの書き込みとシリアルモニターへの自動復帰を確認済みです。Rev.5はコメントのみの変更で、実行コードに変更はありません。Rev.A4の回路と主要機能は電気的に等価な試作回路で検証済みです。最終版Rev.A4基板の製造・実機評価は未実施です。Rev.A3の製造データは公開していません。
 
-USB development VID/PID: 1209:C550 (shared ch55xduino PID). Dedicated PID not yet assigned.
+開発用USB VID/PID：1209:C550（ch55xduino共用PID）。専用PIDは未割当です。
 
 ## Source and licenses / 公開対象
 
-| Item | Location | License |
+| 公開対象 | 格納先 | ライセンス |
 |---|---|---|
 | BODY hardware Rev.A4 | [hardware](hardware/) | [CERN-OHL-P-2.0](LICENSE-HARDWARE) |
 | Original BODY firmware Rev.5 | [firmware](firmware/) | [MIT](LICENSE-FIRMWARE) |
 
-Third-party components retain their respective licenses. HEAD manufacturing data is outside this repository.
+サードパーティーの構成要素には、それぞれのライセンスが適用されます。HEADの製造データは本リポジトリの公開対象外です。
 
-Arduino is a trademark of Arduino S.r.l. This independent project is not affiliated with or endorsed by Arduino.
+ArduinoはArduino S.r.l.の商標です。本プロジェクトは独立したものであり、Arduinoとの提携・公認関係はありません。
 
 Copyright (c) 2026 Takashi Yamamoto.
