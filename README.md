@@ -10,6 +10,8 @@ HEADとArduinoボード定義については[BARONDUINO Everyプロジェクト]
 
 *実装イメージ / Assembled illustration*
 
+製品外形寸法：31 × 28 × 約7.7 mm（ペデスタル込み、突起部・取付用スペーサーを除く）。基板厚：1.6 mm。
+
 Rev.A4ではHEADのUART配線を修正しています。埋め込み前は5本のポゴピンでHEADと接続し、埋め込み後はJ2からHEADのデバッグ端子を介してUPDIおよびUARTにアクセスできます。[ハードウェア仕様・設計データ](hardware/)
 
 ## Features / 機能
