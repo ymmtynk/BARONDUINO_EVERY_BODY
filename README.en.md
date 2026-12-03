@@ -1,0 +1,31 @@
+# BARONDUINO Every BODY
+
+[日本語](README.md) · [BARONDUINO Every](https://github.com/ymmtynk/BARONDUINO_EVERY/blob/main/README.en.md) · [Getting Started](https://baronduino.uk/en/every/start/)
+
+BODY is the CH552G-based USB-C programming and serial interface for BARONDUINO Every HEAD. It uses SerialUPDI at 115200 baud (8E2) for programming. Serial monitoring uses 8N1. See the [English Q&A](https://baronduino.uk/en/every/faq/) for uploading, serial monitoring and indicators.
+
+## Rev.A4 hardware
+
+The board measures 31 × 28 × 1.6 mm. With the pedestal fitted, the assembled height is approximately 8 mm as a design estimate, excluding protrusions and mounting spacers.
+
+- [Editable hardware design and manufacturing files](hardware/)
+- [Pedestal STEP file](hardware/pedestal/BARONDUINO_EVERY_BODY_RevA4_pedestal.step)
+- [Published firmware and build instructions](firmware/)
+
+| BODY J2 | Signal | HEAD debug port |
+| --- | --- | --- |
+| 1 | GND | GND |
+| 2 | UPDI | UPDI |
+| 3 | RXout | RX |
+| 4 | TXin | TX |
+
+For an externally powered HEAD, remove the 5V EN jumper at pins 6–7 and leave BODY’s 5 V line disconnected. Disconnect BODY from HEAD before switching off the external supply. Keep an externally powered HEAD out of BODY’s pogo-pin pedestal.
+
+## Status and licenses
+
+The public firmware in this repository is Rev.5. The Rev.A4 design was validated using an electrically equivalent prototype. Evaluation of the final Rev.A4 board is pending.
+
+- Rev.A4 hardware design: [CERN-OHL-P-2.0](LICENSE-HARDWARE)
+- Original BODY firmware: [MIT](LICENSE-FIRMWARE). Third-party components retain their respective licenses.
+
+Arduino is a trademark of Arduino S.r.l.

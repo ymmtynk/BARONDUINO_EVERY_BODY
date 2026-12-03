@@ -1,5 +1,7 @@
 # BARONDUINO EVERY BODY
 
+[English](README.en.md)
+
 **USB-C / SerialUPDI / USB serial interface for BARONDUINO Every**
 
 HEADの開発・書き込み・シリアル通信を担当するBODYの公式公開リポジトリです。
