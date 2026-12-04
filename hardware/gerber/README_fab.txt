@@ -1,4 +1,5 @@
-BARONDUINO EVERY/BODY (carrier / SerialUPDI programmer, CH552G)  Rev.A4
+BARONDUINO Every/BODY (carrier / SerialUPDI programmer, CH552G)  Rev.A4
+2026-12-04 (same Rev.A4, silk only): board name spelled "BARONDUINO Every/BODY" (was "EVERY/BODY"); only F_SilkS changed, all other layers byte-identical.
 Please check in a Gerber viewer before ordering.
 
 Board      : 31.00 x 28.00 mm, corners R2.5, 2 layers, FR-4 1.6 mm, 1 oz, green solder mask, white silk
