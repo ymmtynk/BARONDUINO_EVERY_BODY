@@ -12,7 +12,7 @@ HEADとArduinoボード定義については[BARONDUINO Everyプロジェクト]
 
 *実装イメージ / Assembled illustration*
 
-製品外形寸法の設計目安は31 × 28 × 約8 mm（ペデスタル込み、突起部・取付用スペーサーを除く）。基板厚1.6 mm、[ペデスタルSTEP](hardware/pedestal/BARONDUINO_EVERY_BODY_RevA4_pedestal.step)の高さは最大4.25 mmです。
+製品外形寸法の設計目安は31 × 28 × 約8 mm（ペデスタル込み、突起部・取付用スペーサーを除く）。基板厚1.6 mm、[ペデスタルSTEP](hardware/pedestal/BARONDUINO_Every_BODY_RevA4_pedestal.step)の高さは最大4.25 mmです。
 
 Rev.A4ではHEADのUART配線を修正しています。埋め込み前は5本のポゴピンでHEADと接続し、埋め込み後はJ2からHEADのデバッグ端子を介してUPDIおよびUARTにアクセスできます。[ハードウェア仕様・設計データ](hardware/)
 

@@ -9,7 +9,7 @@ BODY is the CH552G-based USB-C programming and serial interface for BARONDUINO E
 The board measures 31 × 28 × 1.6 mm. With the pedestal fitted, the assembled height is approximately 8 mm as a design estimate, excluding protrusions and mounting spacers.
 
 - [Editable hardware design and manufacturing files](hardware/)
-- [Pedestal STEP file](hardware/pedestal/BARONDUINO_EVERY_BODY_RevA4_pedestal.step)
+- [Pedestal STEP file](hardware/pedestal/BARONDUINO_Every_BODY_RevA4_pedestal.step)
 - [Published firmware and build instructions](firmware/)
 
 | BODY J2 | Signal | HEAD debug port |

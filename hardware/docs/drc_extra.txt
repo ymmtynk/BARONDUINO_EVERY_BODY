@@ -1,4 +1,4 @@
-BARONDUINO EVERY/BODY BARONDUINO_EVERY_BODY_RevA4  Rev.A4  - Gerber read-back check
+BARONDUINO Every/BODY BARONDUINO_Every_BODY_RevA4  Rev.A4  - Gerber read-back check
 
 [OK] copper: DRC (clearance 0.200, nets, pour, widths, vias)
       min copper clearance found: 0.1500 mm ('USB_DP', 'USB_DM', 'F'); note: power net GND has a 0.3000 mm track [4.75, 11.025]; note: power net GND has a 0.3000 mm track [4.75, 16.975]; note: power net GND has a 0.3000 mm track [6.3475, 10.7775]
