@@ -15,6 +15,10 @@
 
 Rev.A4 corrects the HEAD UART routing: P3.2 TX via R13 to RXout; P3.4 RX via R11 from TXin. J1 shell legs are connected by the connector itself; three unconnected shell pads in DRC are intentional.
 
-KiCad 10 editing, schematic-to-PCB update and Gerber export were tested during development. The Rev.A4 circuit and core functions have been validated on electrically equivalent prototype hardware, as confirmed by the developer. The final Rev.A4 PCB has not yet been manufactured or tested. Review fabrication notes and Gerbers before ordering.
+KiCad 10 editing, schematic-to-PCB update and Gerber export were tested during development.
+
+On December 9, 2026, an Elecrow-manufactured Rev.A4 PCB was assembled and tested using unpublished BODY firmware Rev.7 (1209:BA20). ROM bootloader enumeration, BODY firmware upload, Blink upload to HEAD, bidirectional HEAD–PC serial communication, HEAD absence detection/status indication, and HEAD programming through J2 passed. Bidirectional serial testing confirmed the TXin/RXout routing correction from Rev.A3.
+
+Testing used an existing HEAD board, not the HEAD Rev.A11 five-board sheet. The public Rev.5 firmware (1209:C550) has not been tested on this Rev.A4 board. Rev.7 is planned for publication after dedicated PID approval and merge at pid.codes. Review fabrication notes and Gerbers before ordering.
 
 Copyright (c) 2026 Takashi Yamamoto. [CERN-OHL-P-2.0](../LICENSE-HARDWARE).
