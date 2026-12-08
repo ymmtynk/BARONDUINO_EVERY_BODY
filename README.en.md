@@ -11,6 +11,7 @@ The board measures 31 × 28 × 1.6 mm. With the pedestal fitted, the assembled h
 - [Editable hardware design and manufacturing files](hardware/)
 - [Pedestal STEP file](hardware/pedestal/BARONDUINO_Every_BODY_RevA4_pedestal.step)
 - [Published firmware and build instructions](firmware/)
+- [Windows BODY firmware update and recovery guide (Japanese)](firmware/BODY_FW_Update_Windows.md)
 
 | BODY J2 | Signal | HEAD debug port |
 | --- | --- | --- |
