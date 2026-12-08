@@ -23,7 +23,15 @@ For an externally powered HEAD, remove the 5V EN jumper at pins 6–7 and leave 
 
 ## Status and licenses
 
-The public firmware in this repository is Rev.5. The Rev.A4 design was validated using an electrically equivalent prototype. Evaluation of the final Rev.A4 board is pending.
+The public firmware in this repository is Rev.5 (1209:C550). On December 9, 2026, an Elecrow-manufactured Rev.A4 board was assembled and tested using unpublished firmware Rev.7 (1209:BA20). The following checks passed:
+
+- Blank CH552G ROM bootloader enumeration and BODY firmware upload
+- Blink sketch upload to HEAD
+- Bidirectional serial communication (HEAD to PC and PC to HEAD), confirming the TXin/RXout routing correction from Rev.A3
+- HEAD absence detection and status indication
+- HEAD programming through J2
+
+Testing used an existing HEAD board; the HEAD Rev.A11 five-board sheet was not included in this test. Rev.7 is planned for publication after dedicated PID approval and merge at pid.codes. Rev.5 has not been tested on the manufactured Rev.A4 board. Rev.4 was tested on prototype BODY hardware with HEAD A8; Rev.5 changes comments only.
 
 - Rev.A4 hardware design: [CERN-OHL-P-2.0](LICENSE-HARDWARE)
 - Original BODY firmware: [MIT](LICENSE-FIRMWARE). Third-party components retain their respective licenses.
