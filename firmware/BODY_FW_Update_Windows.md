@@ -47,6 +47,8 @@ Rev.6 / Rev.7の設定は将来の再現用記録です。公開中のRev.5に�
 
 2026-12-09に[上流のボードパッケージ一覧](https://github.com/DeqingSun/ch55xduino/blob/ch55xduino/package_ch55xduino_mcs51_index.json)を確認した時点でも、掲載されている最新コアは0.0.26 / MCS51Tools 2026.07.10でした。[上流のsdcc.sh](https://github.com/DeqingSun/ch55xduino/blob/ch55xduino/ch55xduino/tools/wrapper/sdcc.sh)にもBash配列が残っていました。
 
+同じ不具合は上流の[Issue #192](https://github.com/DeqingSun/ch55xduino/issues/192)で報告され、[PR #194](https://github.com/DeqingSun/ch55xduino/pull/194)に修正が提出されています。2026-12-09時点では未マージです。**修正が取り込まれ、インストールするコア・ツールの配布版に含まれれば、この差し替えは不要です。** マージだけでは既存のインストール済みファイルは更新されません。修正済み配布版を確認したら、この節に最初の修正済み版と「その版以降は差し替え不要」を追記します。
+
 WindowsではこのスクリプトがBusyBox ashで実行され、配列構文で文法エラーになった記録があります。該当環境を再現する場合：
 
 1. Arduino IDEを終了します。
