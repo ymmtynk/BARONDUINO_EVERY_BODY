@@ -15,7 +15,7 @@
 
 ## Component value update — 2026-12-09
 
-R7 (DL1 PWR green) changed from 330 Ω to 2.2 kΩ (2k2), and R8 (DL2 MON blue) from 330 Ω to 180 Ω (180R), following brightness adjustment on the assembled board. R9–R13 remain 330 Ω. This is a component-value-only update: PCB revision remains Rev.A4; copper, silkscreen, holes and Gerber files are unchanged. BOM, pick-and-place values, schematic PDF and editable KiCad files reflect the new values. The functional validation recorded below was performed before this resistor replacement, with the original 330 Ω values.
+R7 (DL1 PWR green) changed from 330 Ω to 2.2 kΩ (2k2), and R8 (DL2 MON blue) from 330 Ω to 180 Ω (180R), following brightness adjustment on the assembled board. R9–R13 remain 330 Ω. This is a component-value-only update: PCB revision remains Rev.A4; copper, silkscreen, holes and Gerber files are unchanged. BOM, pick-and-place values, schematic PDF and editable KiCad files reflect the new values.
 
 Rev.A4 corrects the HEAD UART routing: P3.2 TX via R13 to RXout; P3.4 RX via R11 from TXin. J1 shell legs are connected by the connector itself; three unconnected shell pads in DRC are intentional.
 
